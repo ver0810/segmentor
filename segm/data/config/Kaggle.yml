@@ -1,0 +1,47 @@
+- color:
+    - 255
+    - 255
+    - 255
+  id: 0
+  isthing: 0
+  name: nothing
+
+- color:
+    - 255
+    - 0
+    - 0
+  id: 1
+  isthing: 0
+  name: defect_class_1
+
+- color:
+    - 0
+    - 255
+    - 0
+  id: 2
+  isthing: 0
+  name: defect_class_2
+
+- color:
+    - 0
+    - 0
+    - 255
+  id: 3
+  isthing: 0
+  name: defect_class_3
+
+- color:
+    - 255
+    - 255
+    - 0
+  id: 4
+  isthing: 0
+  name: defect_class_4
+
+- color:
+    - 0
+    - 0
+    - 0
+  id: 5
+  isthing: 0
+  name: ok

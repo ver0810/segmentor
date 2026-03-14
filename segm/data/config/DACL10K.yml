@@ -1,0 +1,85 @@
+# DACL-10K Class Definitions
+# 19 classes: 13 damage classes + 6 object classes
+
+# Background/Unknown (id=0)
+- color: [0, 0, 0]
+  id: 0
+  name: background
+
+# Damage classes (id=1-13)
+- color: [128, 0, 0]
+  id: 1
+  name: Crack
+
+- color: [0, 128, 0]
+  id: 2
+  name: ACrack
+
+- color: [128, 128, 0]
+  id: 3
+  name: Wetspot
+
+- color: [0, 0, 128]
+  id: 4
+  name: Efflorescence
+
+- color: [128, 0, 128]
+  id: 5
+  name: Rust
+
+- color: [0, 128, 128]
+  id: 6
+  name: Rockpocket
+
+- color: [192, 0, 0]
+  id: 7
+  name: Hollowareas
+
+- color: [0, 192, 0]
+  id: 8
+  name: Cavity
+
+- color: [192, 192, 0]
+  id: 9
+  name: Spalling
+
+- color: [0, 0, 192]
+  id: 10
+  name: Graffiti
+
+- color: [192, 0, 192]
+  id: 11
+  name: Weathering
+
+- color: [0, 192, 192]
+  id: 12
+  name: Restformwork
+
+- color: [192, 192, 192]
+  id: 13
+  name: ExposedRebars
+
+# Object classes (id=14-19)
+- color: [64, 0, 0]
+  id: 14
+  name: Bearing
+
+- color: [0, 64, 0]
+  id: 15
+  name: EJoint
+
+- color: [64, 64, 0]
+  id: 16
+  name: Drainage
+
+- color: [0, 0, 64]
+  id: 17
+  name: PEquipment
+
+- color: [64, 0, 64]
+  id: 18
+  name: JTape
+
+- color: [0, 64, 64]
+  id: 19
+  name: WConccor
